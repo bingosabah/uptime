@@ -92,37 +92,37 @@ sites:
     url: https://1borneohypermall.com/wp-login.php
     expectedStatusCodes:
       - 200
-    __dangerous__body_up: user_login
+    __dangerous__body_down_if_text_missing: user_login
   - name: acbeautylane.com.my
     url: https://acbeautylane.com.my/wp-login.php
     expectedStatusCodes:
       - 200
-    __dangerous__body_up: user_login
+    __dangerous__body_down_if_text_missing: user_login
   - name: aeiwellness.com
     url: https://aeiwellness.com/wp-login.php
     expectedStatusCodes:
       - 200
-    __dangerous__body_up: user_login
+    __dangerous__body_down_if_text_missing: user_login
   - name: almacrest.edu.my
     url: https://almacrest.edu.my/wp-login.php
     expectedStatusCodes:
       - 200
-    __dangerous__body_up: user_login
+    __dangerous__body_down_if_text_missing: user_login
   - name: Asian Supply Base (login page)
     url: https://asiansupplybase.my/wp-login.php
     expectedStatusCodes:
       - 200
-    __dangerous__body_up: user_login
+    __dangerous__body_down_if_text_missing: user_login
   - name: azamjaya.my
     url: https://azamjaya.my/wp-login.php
     expectedStatusCodes:
       - 200
-    __dangerous__body_up: user_login
+    __dangerous__body_down_if_text_missing: user_login
   - name: baliboforthotel.com
     url: https://baliboforthotel.com/wp-login.php
     expectedStatusCodes:
       - 200
-    __dangerous__body_up: user_login
+    __dangerous__body_down_if_text_missing: user_login
   - name: bingodigital.marketing
     url: https://bingodigital.marketing/
     expectedStatusCodes:
@@ -135,7 +135,7 @@ sites:
     url: https://borneonatureexplorer.com/wp-login.php
     expectedStatusCodes:
       - 200
-    __dangerous__body_up: user_login
+    __dangerous__body_down_if_text_missing: user_login
   - name: cincupearl.com
     url: https://cincupearl.com/
     expectedStatusCodes:
@@ -144,17 +144,17 @@ sites:
     url: https://doncasterhilldental.com.au/wp-login.php
     expectedStatusCodes:
       - 200
-    __dangerous__body_up: user_login
+    __dangerous__body_down_if_text_missing: user_login
   - name: dreamcouture.com.my
     url: https://dreamcouture.com.my/wp-login.php
     expectedStatusCodes:
       - 200
-    __dangerous__body_up: user_login
+    __dangerous__body_down_if_text_missing: user_login
   - name: easysmile.com.my
     url: https://easysmile.com.my/wp-login.php
     expectedStatusCodes:
       - 200
-    __dangerous__body_up: user_login
+    __dangerous__body_down_if_text_missing: user_login
   - name: ecogreenpia.com
     url: https://ecogreenpia.com/
     expectedStatusCodes:
@@ -163,37 +163,37 @@ sites:
     url: https://emasdinamik.com/wp-login.php
     expectedStatusCodes:
       - 200
-    __dangerous__body_up: user_login
+    __dangerous__body_down_if_text_missing: user_login
   - name: Evolusi Bersatu (login page)
     url: https://evolusi-bersatu.com/wp-login.php
     expectedStatusCodes:
       - 200
-    __dangerous__body_up: user_login
+    __dangerous__body_down_if_text_missing: user_login
   - name: globalwellnesstrip.com
     url: https://globalwellnesstrip.com/wp-login.php
     expectedStatusCodes:
       - 200
-    __dangerous__body_up: user_login
+    __dangerous__body_down_if_text_missing: user_login
   - name: happyflorist.my
     url: https://happyflorist.my/wp-login.php
     expectedStatusCodes:
       - 200
-    __dangerous__body_up: user_login
+    __dangerous__body_down_if_text_missing: user_login
   - name: hellosabah.com
     url: https://hellosabah.com/wp-login.php
     expectedStatusCodes:
       - 200
-    __dangerous__body_up: user_login
+    __dangerous__body_down_if_text_missing: user_login
   - name: hochongyong.com
     url: https://hochongyong.com/wp-login.php
     expectedStatusCodes:
       - 200
-    __dangerous__body_up: user_login
+    __dangerous__body_down_if_text_missing: user_login
   - name: homesuite.my
     url: https://homesuite.my/wp-login.php
     expectedStatusCodes:
       - 200
-    __dangerous__body_up: user_login
+    __dangerous__body_down_if_text_missing: user_login
   - name: insleisureborneo.com
     url: https://insleisureborneo.com/
     expectedStatusCodes:
@@ -202,57 +202,57 @@ sites:
     url: https://islandexplorerholidays.tl/wp-login.php
     expectedStatusCodes:
       - 200
-    __dangerous__body_up: user_login
+    __dangerous__body_down_if_text_missing: user_login
   - name: jhbersatu.com
     url: https://jhbersatu.com/wp-login.php
     expectedStatusCodes:
       - 200
-    __dangerous__body_up: user_login
+    __dangerous__body_down_if_text_missing: user_login
   - name: jsadvisorysabah.com.my
     url: https://jsadvisorysabah.com.my/wp-login.php
     expectedStatusCodes:
       - 200
-    __dangerous__body_up: user_login
+    __dangerous__body_down_if_text_missing: user_login
   - name: jwadesignbuild.com
     url: https://jwadesignbuild.com/wp-login.php
     expectedStatusCodes:
       - 200
-    __dangerous__body_up: user_login
+    __dangerous__body_down_if_text_missing: user_login
   - name: Kim Teck Cheong (login page)
     url: https://kimteckcheong.com/wp-login.php
     expectedStatusCodes:
       - 200
-    __dangerous__body_up: user_login
+    __dangerous__body_down_if_text_missing: user_login
   - name: Klinik Malaysia (login page)
     url: https://klinikmalaysia.com.my/wp-login.php
     expectedStatusCodes:
       - 200
-    __dangerous__body_up: user_login
+    __dangerous__body_down_if_text_missing: user_login
   - name: kokolhaven.com
     url: https://kokolhaven.com/wp-login.php
     expectedStatusCodes:
       - 200
-    __dangerous__body_up: user_login
+    __dangerous__body_down_if_text_missing: user_login
   - name: kotakinabaluflorist.com
     url: https://kotakinabaluflorist.com/wp-login.php
     expectedStatusCodes:
       - 200
-    __dangerous__body_up: user_login
+    __dangerous__body_down_if_text_missing: user_login
   - name: medisinar.com
     url: https://medisinar.com/wp-login.php
     expectedStatusCodes:
       - 200
-    __dangerous__body_up: user_login
+    __dangerous__body_down_if_text_missing: user_login
   - name: mfgnutrition.com
     url: https://mfgnutrition.com/wp-login.php
     expectedStatusCodes:
       - 200
-    __dangerous__body_up: user_login
+    __dangerous__body_down_if_text_missing: user_login
   - name: mirdentalclinic.com
     url: https://mirdentalclinic.com/wp-login.php
     expectedStatusCodes:
       - 200
-    __dangerous__body_up: user_login
+    __dangerous__body_down_if_text_missing: user_login
   - name: my-evomedic.com
     url: https://my-evomedic.com/
     expectedStatusCodes:
@@ -261,17 +261,17 @@ sites:
     url: https://ogsesabah.com/wp-login.php
     expectedStatusCodes:
       - 200
-    __dangerous__body_up: user_login
+    __dangerous__body_down_if_text_missing: user_login
   - name: permaipolyclinics.com
     url: https://permaipolyclinics.com/wp-login.php
     expectedStatusCodes:
       - 200
-    __dangerous__body_up: user_login
+    __dangerous__body_down_if_text_missing: user_login
   - name: presmedic.com.my
     url: https://presmedic.com.my/wp-login.php
     expectedStatusCodes:
       - 200
-    __dangerous__body_up: user_login
+    __dangerous__body_down_if_text_missing: user_login
   - name: qimaghealthybuildings.com
     url: https://qimaghealthybuildings.com/
     expectedStatusCodes:
@@ -280,47 +280,47 @@ sites:
     url: https://ronnychamco.com/wp-login.php
     expectedStatusCodes:
       - 200
-    __dangerous__body_up: user_login
+    __dangerous__body_down_if_text_missing: user_login
   - name: sabahholidays.com
     url: https://sabahholidays.com/wp-login.php
     expectedStatusCodes:
       - 200
-    __dangerous__body_up: user_login
+    __dangerous__body_down_if_text_missing: user_login
   - name: sabahindustrialland.com
     url: https://sabahindustrialland.com/wp-login.php
     expectedStatusCodes:
       - 200
-    __dangerous__body_up: user_login
+    __dangerous__body_down_if_text_missing: user_login
   - name: schbeng.my
     url: https://schbeng.my/wp-login.php
     expectedStatusCodes:
       - 200
-    __dangerous__body_up: user_login
+    __dangerous__body_down_if_text_missing: user_login
   - name: seaquesttours.net
     url: https://seaquesttours.net/wp-login.php
     expectedStatusCodes:
       - 200
-    __dangerous__body_up: user_login
+    __dangerous__body_down_if_text_missing: user_login
   - name: securido.my
     url: https://securido.my/wp-login.php
     expectedStatusCodes:
       - 200
-    __dangerous__body_up: user_login
+    __dangerous__body_down_if_text_missing: user_login
   - name: stayjoy.my
     url: https://stayjoy.my/wp-login.php
     expectedStatusCodes:
       - 200
-    __dangerous__body_up: user_login
+    __dangerous__body_down_if_text_missing: user_login
   - name: subseaventure.com
     url: https://subseaventure.com/wp-login.php
     expectedStatusCodes:
       - 200
-    __dangerous__body_up: user_login
+    __dangerous__body_down_if_text_missing: user_login
   - name: Suria Group (login page)
     url: https://suriagroup.com.my/wp-login.php
     expectedStatusCodes:
       - 200
-    __dangerous__body_up: user_login
+    __dangerous__body_down_if_text_missing: user_login
   - name: thengda.com
     url: https://thengda.com/
     expectedStatusCodes:
@@ -329,22 +329,22 @@ sites:
     url: https://thepalacehotelkk.com/wp-login.php
     expectedStatusCodes:
       - 200
-    __dangerous__body_up: user_login
+    __dangerous__body_down_if_text_missing: user_login
   - name: thesigar.com
     url: https://thesigar.com/wp-login.php
     expectedStatusCodes:
       - 200
-    __dangerous__body_up: user_login
+    __dangerous__body_down_if_text_missing: user_login
   - name: travelhuntermy.com
     url: https://travelhuntermy.com/wp-login.php
     expectedStatusCodes:
       - 200
-    __dangerous__body_up: user_login
+    __dangerous__body_down_if_text_missing: user_login
   - name: Sabah Ports (SPSB) (inside page - REST API)
     url: https://spsb.com.my/wp-json/
     expectedStatusCodes:
       - 200
-    __dangerous__body_up: namespaces
+    __dangerous__body_down_if_text_missing: namespaces
 
 assignees:
   - bingosabah
