@@ -1156,19 +1156,20 @@
     "url": "https://jwadesignbuild.com/wp-login.php",
     "icon": "https://icons.duckduckgo.com/ip3/jwadesignbuild.com.ico",
     "slug": "jwadesignbuild-com",
-    "status": "down",
-    "uptime": "99.81%",
-    "uptimeDay": "99.81%",
-    "uptimeWeek": "99.81%",
-    "uptimeMonth": "99.81%",
-    "uptimeYear": "99.81%",
-    "time": 8808,
-    "timeDay": 8808,
-    "timeWeek": 8808,
-    "timeMonth": 8808,
-    "timeYear": 8808,
+    "status": "up",
+    "uptime": "67.53%",
+    "uptimeDay": "67.53%",
+    "uptimeWeek": "67.53%",
+    "uptimeMonth": "67.53%",
+    "uptimeYear": "67.53%",
+    "time": 7925,
+    "timeDay": 7925,
+    "timeWeek": 7925,
+    "timeMonth": 7925,
+    "timeYear": 7925,
     "dailyMinutesDown": {
-      "2026-12-21": 2
+      "2026-12-22": 109,
+      "2026-12-21": 268
     }
   },
   {
