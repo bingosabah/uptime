@@ -735,11 +735,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/acbeautylane.com.my.ico",
     "slug": "acbeautylane-com-my",
     "status": "up",
-    "uptime": "81.69%",
+    "uptime": "81.70%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "75.86%",
-    "uptimeMonth": "81.69%",
-    "uptimeYear": "81.69%",
+    "uptimeMonth": "81.70%",
+    "uptimeYear": "81.70%",
     "time": 1293,
     "timeDay": 1677,
     "timeWeek": 1389,
@@ -846,8 +846,8 @@
     "slug": "azamjaya-my",
     "status": "down",
     "uptime": "80.29%",
-    "uptimeDay": "99.74%",
-    "uptimeWeek": "76.06%",
+    "uptimeDay": "99.67%",
+    "uptimeWeek": "76.05%",
     "uptimeMonth": "80.29%",
     "uptimeYear": "80.29%",
     "time": 784,
@@ -865,7 +865,7 @@
       "2026-12-28": 172,
       "2026-12-30": 520,
       "2026-12-31": 343,
-      "2027-01-01": 4
+      "2027-01-01": 5
     }
   },
   {
@@ -1110,11 +1110,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/emasdinamik.com.ico",
     "slug": "emas-dinamik-login-page",
     "status": "down",
-    "uptime": "80.36%",
-    "uptimeDay": "99.76%",
-    "uptimeWeek": "76.13%",
-    "uptimeMonth": "80.36%",
-    "uptimeYear": "80.36%",
+    "uptime": "80.35%",
+    "uptimeDay": "99.69%",
+    "uptimeWeek": "76.12%",
+    "uptimeMonth": "80.35%",
+    "uptimeYear": "80.35%",
     "time": 2148,
     "timeDay": 1794,
     "timeWeek": 2027,
@@ -1130,7 +1130,7 @@
       "2026-12-28": 169,
       "2026-12-30": 518,
       "2026-12-31": 341,
-      "2027-01-01": 3
+      "2027-01-01": 4
     }
   },
   {
@@ -1139,11 +1139,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/evolusi-bersatu.com.ico",
     "slug": "evolusi-bersatu-login-page",
     "status": "down",
-    "uptime": "81.91%",
-    "uptimeDay": "99.78%",
-    "uptimeWeek": "76.14%",
-    "uptimeMonth": "81.91%",
-    "uptimeYear": "81.91%",
+    "uptime": "81.90%",
+    "uptimeDay": "99.71%",
+    "uptimeWeek": "76.13%",
+    "uptimeMonth": "81.90%",
+    "uptimeYear": "81.90%",
     "time": 1855,
     "timeDay": 1797,
     "timeWeek": 1776,
@@ -1159,7 +1159,7 @@
       "2026-12-28": 169,
       "2026-12-30": 518,
       "2026-12-31": 341,
-      "2027-01-01": 3
+      "2027-01-01": 4
     }
   },
   {
@@ -1270,11 +1270,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/homesuite.my.ico",
     "slug": "homesuite-my",
     "status": "up",
-    "uptime": "81.83%",
+    "uptime": "81.84%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "76.01%",
-    "uptimeMonth": "81.83%",
-    "uptimeYear": "81.83%",
+    "uptimeMonth": "81.84%",
+    "uptimeYear": "81.84%",
     "time": 1249,
     "timeDay": 1174,
     "timeWeek": 1203,
@@ -1410,11 +1410,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/jwadesignbuild.com.ico",
     "slug": "jwadesignbuild-com",
     "status": "down",
-    "uptime": "78.09%",
-    "uptimeDay": "99.82%",
-    "uptimeWeek": "76.22%",
-    "uptimeMonth": "78.09%",
-    "uptimeYear": "78.09%",
+    "uptime": "78.08%",
+    "uptimeDay": "99.75%",
+    "uptimeWeek": "76.21%",
+    "uptimeMonth": "78.08%",
+    "uptimeYear": "78.08%",
     "time": 3927,
     "timeDay": 2464,
     "timeWeek": 3527,
@@ -1432,7 +1432,7 @@
       "2026-12-28": 166,
       "2026-12-30": 517,
       "2026-12-31": 339,
-      "2027-01-01": 3
+      "2027-01-01": 4
     }
   },
   {
@@ -1553,11 +1553,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/medisinar.com.ico",
     "slug": "medisinar-com",
     "status": "down",
-    "uptime": "80.49%",
-    "uptimeDay": "99.84%",
-    "uptimeWeek": "76.27%",
-    "uptimeMonth": "80.49%",
-    "uptimeYear": "80.49%",
+    "uptime": "80.48%",
+    "uptimeDay": "99.77%",
+    "uptimeWeek": "76.26%",
+    "uptimeMonth": "80.48%",
+    "uptimeYear": "80.48%",
     "time": 1743,
     "timeDay": 1640,
     "timeWeek": 1717,
@@ -1573,7 +1573,7 @@
       "2026-12-28": 165,
       "2026-12-30": 515,
       "2026-12-31": 338,
-      "2027-01-01": 2
+      "2027-01-01": 3
     }
   },
   {
@@ -1686,7 +1686,7 @@
     "status": "down",
     "uptime": "77.49%",
     "uptimeDay": "66.77%",
-    "uptimeWeek": "71.49%",
+    "uptimeWeek": "71.48%",
     "uptimeMonth": "77.49%",
     "uptimeYear": "77.49%",
     "time": 1620,
@@ -1704,7 +1704,7 @@
       "2026-12-28": 163,
       "2026-12-30": 514,
       "2026-12-31": 823,
-      "2027-01-01": 2
+      "2027-01-01": 3
     }
   },
   {
@@ -1788,8 +1788,8 @@
     "slug": "sabahholidays-com",
     "status": "down",
     "uptime": "78.37%",
-    "uptimeDay": "99.88%",
-    "uptimeWeek": "76.29%",
+    "uptimeDay": "99.81%",
+    "uptimeWeek": "76.28%",
     "uptimeMonth": "78.37%",
     "uptimeYear": "78.37%",
     "time": 1767,
@@ -1807,7 +1807,7 @@
       "2026-12-28": 163,
       "2026-12-30": 514,
       "2026-12-31": 342,
-      "2027-01-01": 2
+      "2027-01-01": 3
     }
   },
   {
@@ -1994,7 +1994,7 @@
     "status": "down",
     "uptime": "54.48%",
     "uptimeDay": "0.00%",
-    "uptimeWeek": "27.67%",
+    "uptimeWeek": "27.66%",
     "uptimeMonth": "54.48%",
     "uptimeYear": "54.48%",
     "time": 224,
@@ -2003,7 +2003,7 @@
     "timeMonth": 224,
     "timeYear": 224,
     "dailyMinutesDown": {
-      "2027-01-01": 566,
+      "2027-01-01": 567,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
@@ -2073,11 +2073,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/travelhuntermy.com.ico",
     "slug": "travelhuntermy-com",
     "status": "up",
-    "uptime": "82.01%",
+    "uptime": "82.02%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "76.20%",
-    "uptimeMonth": "82.01%",
-    "uptimeYear": "82.01%",
+    "uptimeMonth": "82.02%",
+    "uptimeYear": "82.02%",
     "time": 1252,
     "timeDay": 1442,
     "timeWeek": 1180,
