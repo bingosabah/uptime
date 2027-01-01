@@ -47,6 +47,12 @@ sites:
     url: https://go.kama.com.my
   - name: Luxe Ride Travel & Tours
     url: https://luxeride.com.my
+  # Consultant list = needs the website AND its database. Change the address when the site moves to www.feng-shui.com.
+  - name: Qi-Mag Institute
+    url: https://institute.qimaghealthybuildings.com/en/consultants/
+    expectedStatusCodes:
+      - 200
+    __dangerous__body_down_if_text_missing: p-person
   # Bingo and Daniel's own
   - name: Bingo Web Design
     url: https://bingowebdesign.my
